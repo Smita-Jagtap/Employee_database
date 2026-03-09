@@ -71,6 +71,7 @@ class EmployeeManager:
                 return
             self.data = self.data[self.data["ID"] != cid].reset_index(drop=True)
             self.data.to_csv(self.file_path, index=False)
+            logger.info("ID deleted successfully")
 
 
 
