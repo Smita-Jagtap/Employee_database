@@ -1,0 +1,40 @@
+2026-03-05 16:38:22,929 - INFO - Employee data loaded successfully
+2026-03-05 16:40:02,123 - INFO - Employee data loaded successfully
+2026-03-05 16:42:09,095 - INFO - New employee added
+2026-03-05 17:25:38,269 - INFO - Employee data loaded successfully
+2026-03-05 17:25:38,271 - INFO - Employee data loaded successfully
+2026-03-05 17:35:50,351 - INFO - Employee data loaded successfully
+2026-03-05 17:35:55,460 - ERROR - ID filter error: Can only use .str accessor with string values!
+2026-03-05 17:36:03,753 - ERROR - ID filter error: Can only use .str accessor with string values!
+2026-03-05 17:36:42,498 - INFO - Employee data loaded successfully
+2026-03-05 17:36:47,232 - ERROR - ID filter error: Can only use .str accessor with string values!
+2026-03-05 17:37:58,724 - INFO - Employee data loaded successfully
+2026-03-05 17:42:36,119 - INFO - Employee data loaded successfully
+2026-03-05 17:42:39,874 - ERROR - ID filter error: 'Series' object has no attribute 'int'
+2026-03-05 17:43:20,213 - INFO - Employee data loaded successfully
+2026-03-05 17:43:22,820 - ERROR - ID filter error: 'Series' object has no attribute 'int'
+2026-03-05 17:43:34,959 - ERROR - ID filter error: 'Series' object has no attribute 'int'
+2026-03-05 17:54:36,276 - INFO - Employee data loaded successfully
+2026-03-05 17:56:14,297 - INFO - Employee data loaded successfully
+2026-03-05 17:58:50,321 - INFO - Employee data loaded successfully
+2026-03-05 18:01:15,010 - INFO - New employee added
+2026-03-06 13:29:22,395 - INFO - Employee data loaded successfully
+2026-03-06 13:29:44,558 - INFO - New employee added
+2026-03-06 15:07:27,611 - INFO - Employee data loaded successfully
+2026-03-06 15:54:25,898 - INFO - Employee data loaded successfully
+2026-03-06 16:16:12,002 - INFO - Employee data loaded successfully
+2026-03-06 16:16:29,044 - ERROR - ID filter error: 'DataFrame' object has no attribute 'remove'
+2026-03-06 16:25:06,473 - INFO - Employee data loaded successfully
+2026-03-06 16:25:20,384 - ERROR - ID filter error: 'DataFrame' object has no attribute 'remove'
+2026-03-06 17:02:36,478 - INFO - Employee data loaded successfully
+2026-03-06 17:03:44,354 - INFO - Employee data loaded successfully
+2026-03-06 17:03:44,356 - INFO - Employee data loaded successfully
+2026-03-09 12:19:35,201 - INFO - Employee data loaded successfully
+2026-03-09 12:30:40,824 - INFO - Employee data loaded successfully
+2026-03-09 12:31:10,871 - ERROR - ID filter error: argument of type 'method' is not iterable
+2026-03-09 12:33:29,530 - INFO - Employee data loaded successfully
+2026-03-09 12:33:42,369 - ERROR - ID filter error: argument of type 'method' is not iterable
+2026-03-09 12:34:08,570 - ERROR - ID filter error: argument of type 'method' is not iterable
+2026-03-09 12:36:03,545 - INFO - Employee data loaded successfully
+2026-03-09 12:37:00,584 - INFO - Employee data loaded successfully
+2026-03-09 12:45:11,872 - INFO - Employee data loaded successfully

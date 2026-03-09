@@ -1,0 +1,28 @@
+[project]
+name = "employee-data-manager"
+version = "0.1.0"
+description = "Manage employees stored in CSV with logging and CLI"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pandas>=2.0.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+
+[tool.ruff]
+line-length = 100
+select = ["E","F","I","UP","B","S"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
